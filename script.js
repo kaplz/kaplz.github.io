@@ -493,9 +493,9 @@ const devicesData = [
     specs: '<strong>Принтер:</strong> FlashForge Adventurer 5M (CoreXY)<br><strong>Модификации:</strong> Кастомный закрытый корпус<br><strong>Скорость:</strong> макс. 600 мм/с, уск. 20000 мм/с²'
   },
   {
-    title: 'Nothing Phone (1)',
-    img: 'assets/images/nothing_phone.png',
-    specs: '<strong>Смартфон:</strong> Nothing Phone (1)<br><strong>Память:</strong> 16 GB RAM / 256 GB ROM<br><strong>ОС:</strong> Nothing OS 3.2'
+    title: 'Google Pixel 11 Pro XL',
+    img: 'assets/images/google_pixel.png',
+    specs: '<strong>Смартфон:</strong> Google Pixel 11 Pro XL<br><strong>Память:</strong> 16 GB RAM / 512 GB ROM<br><strong>ОС:</strong> Android 17'
   }
 ];
 
