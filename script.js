@@ -485,7 +485,7 @@ const devicesData = [
   {
     title: 'ASUS ExpertBook B3 Flip',
     img: 'assets/images/asus expertbook.png',
-    specs: '<strong>CPU:</strong> Intel Core i7-1255U (1.70 GHz)<br><strong>GPU:</strong> Intel Iris Xe Graphics<br><strong>RAM:</strong> 16 GB (3200 MT/s) • <strong>Disk:</strong> 477 GB<br><strong>ОС:</strong> Windows 11 Pro'
+    specs: '<strong>Ноутбук:</strong> ASUS ExpertBook B3 Flip<br><strong>Память:</strong> 16 GB RAM/ 512 GB SSD<br><strong>ОС:</strong> Windows 11 Pro'
   },
   {
     title: 'FlashForge Adventurer 5M',
@@ -493,7 +493,7 @@ const devicesData = [
     specs: '<strong>Принтер:</strong> FlashForge Adventurer 5M (CoreXY)<br><strong>Модификации:</strong> Кастомный закрытый корпус<br><strong>Скорость:</strong> макс. 600 мм/с, уск. 20000 мм/с²'
   },
   {
-    title: 'Pixel 11 Pro XL',
+    title: 'Google Pixel 11 Pro XL',
     img: 'assets/images/google_pixel.png',
     specs: '<strong>Смартфон:</strong> Google Pixel 11 Pro XL<br><strong>Память:</strong> 16 GB RAM / 512 GB ROM<br><strong>ОС:</strong> Android 17'
   }
