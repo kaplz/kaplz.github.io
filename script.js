@@ -485,7 +485,7 @@ const devicesData = [
   {
     title: 'ASUS ExpertBook B3 Flip',
     img: 'assets/images/asus expertbook.png',
-    specs: '<strong>CPU:</strong> Intel Core i7-1255U (1.70 GHz)<br><strong>GPU:</strong> Intel Iris Xe Graphics<br><strong>RAM:</strong> 16 GB (3200 MT/s) • <strong>Disk:</strong> 477 GB<br><strong>ОС:</strong> Windows / Linux'
+    specs: '<strong>CPU:</strong> Intel Core i7-1255U (1.70 GHz)<br><strong>GPU:</strong> Intel Iris Xe Graphics<br><strong>RAM:</strong> 16 GB (3200 MT/s) • <strong>Disk:</strong> 477 GB<br><strong>ОС:</strong> Windows 11 Pro'
   },
   {
     title: 'FlashForge Adventurer 5M',
